@@ -29,7 +29,8 @@ This is normal for any app that is not from the Play Store. It is a one-time ste
 1. If you see **"your phone isn't allowed to install unknown apps from this source"**, tap **Settings**.
 2. Turn on **Allow from this source**.
 3. Go back and tap the APK again, then tap **Install**.
-4. If Play Protect or your phone's security scan warns about an unknown developer, tap **More details**, then **Install anyway**.
+   
+5. If Play Protect or your phone's security scan warns about an unknown developer, tap **More details**, then **Install anyway**.
 
 If nothing appears and the install just cancels, open **Settings**, then **Apps**, then **Special app access**, then **Install unknown apps**, and allow the app you opened the file from (Chrome, Files or WhatsApp).
 
